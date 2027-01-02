@@ -1,0 +1,409 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>ShopFromHere - Online Shopping</title>
+
+    <!-- Internal CSS -->
+    <style>
+
+        /* Basic Styling */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #e3e6e6;
+        }
+
+        /* Disclaimer */
+        .disclaimer {
+            background-color: #f5f5f5;
+            color: #555;
+            text-align: center;
+            padding: 7px;
+            font-size: 11px;
+            letter-spacing: 2px;
+            font-weight: bold;
+        }
+
+        /* Header */
+        header {
+            background-color: #131921;
+            color: white;
+            display: flex;
+            align-items: center;
+            justify-content: space-around;
+            padding: 15px;
+        }
+
+        /* Website Logo */
+        .logo {
+            font-size: 27px;
+            font-weight: bold;
+            color: #ff9900;
+        }
+
+        /* Search Bar */
+        .search-box {
+            display: flex;
+        }
+
+        .search-box input {
+            width: 350px;
+            padding: 11px;
+            border: none;
+            border-radius: 4px 0 0 4px;
+            outline: none;
+        }
+
+        .search-box button {
+            padding: 11px 18px;
+            background-color: #febd69;
+            border: none;
+            cursor: pointer;
+            border-radius: 0 4px 4px 0;
+        }
+
+        /* Menu */
+        .menu a {
+            color: white;
+            text-decoration: none;
+            margin: 10px;
+            font-size: 14px;
+        }
+
+        .menu a:hover {
+            color: #ff9900;
+        }
+
+        /* Categories */
+        .categories {
+            background-color: #232f3e;
+            padding: 13px;
+            text-align: center;
+        }
+
+        .categories a {
+            color: white;
+            text-decoration: none;
+            margin: 20px;
+            font-size: 15px;
+        }
+
+        .categories a:hover {
+            color: #febd69;
+        }
+
+        /* Welcome Banner */
+        .banner {
+            background-color: #ffd814;
+            text-align: center;
+            padding: 40px;
+            margin: 15px;
+            border-radius: 5px;
+        }
+
+        .banner h1 {
+            font-size: 32px;
+            color: #131921;
+        }
+
+        .banner p {
+            margin-top: 12px;
+            font-size: 18px;
+        }
+
+        /* Product Heading */
+        .heading {
+            text-align: center;
+            margin: 25px;
+            color: #131921;
+        }
+
+        /* Product Container */
+        .products {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 25px;
+            padding: 20px;
+        }
+
+        /* Individual Product */
+        .product {
+            background-color: white;
+            width: 230px;
+            padding: 15px;
+            text-align: center;
+            border-radius: 7px;
+            box-shadow: 0 2px 6px gray;
+            transition: 0.3s;
+        }
+
+        .product:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 5px 12px gray;
+        }
+
+        .product img {
+            width: 100%;
+            height: 170px;
+            object-fit: contain;
+            margin-bottom: 12px;
+        }
+
+        .product h3 {
+            margin: 10px;
+            color: #131921;
+        }
+
+        .price {
+            color: #b12704;
+            font-size: 20px;
+            font-weight: bold;
+        }
+
+        .product button {
+            background-color: #ffd814;
+            border: none;
+            padding: 10px 20px;
+            margin-top: 15px;
+            border-radius: 20px;
+            cursor: pointer;
+        }
+
+        .product button:hover {
+            background-color: #f7ca00;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #131921;
+            color: white;
+            text-align: center;
+            padding: 25px;
+            margin-top: 25px;
+        }
+
+        footer h3 {
+            color: #ff9900;
+            margin-bottom: 10px;
+        }
+
+        footer p {
+            margin: 7px;
+            font-size: 13px;
+        }
+
+        /* Responsive Website */
+        @media (max-width: 700px) {
+
+            header {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            .search-box input {
+                width: 200px;
+            }
+
+            .categories a {
+                display: inline-block;
+                margin: 8px;
+            }
+
+            .banner h1 {
+                font-size: 24px;
+            }
+
+            .product {
+                width: 90%;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- Disclaimer -->
+    <div class="disclaimer">
+        THIS IS NOT A COMMERCIAL WEBSITE
+    </div>
+
+    <!-- Header Section -->
+    <header>
+
+        <div class="logo">
+            ShopFromHere
+        </div>
+
+        <div class="search-box">
+            <input type="text"
+            placeholder="Search for products...">
+
+            <button>Search</button>
+        </div>
+
+        <div class="menu">
+            <a href="#">Login</a>
+            <a href="#">Account</a>
+            <a href="#">Cart 🛒</a>
+        </div>
+
+    </header>
+
+    <!-- Navigation Categories -->
+    <div class="categories">
+
+        <a href="#">Home</a>
+        <a href="#">Mobiles</a>
+        <a href="#">Electronics</a>
+        <a href="#">Fashion</a>
+        <a href="#">Books</a>
+        <a href="#">Accessories</a>
+
+    </div>
+
+    <!-- Welcome Banner -->
+    <div class="banner">
+
+        <h1>Welcome to ShopFromHere!</h1>
+
+        <p>
+            Discover Amazing Products at Great Prices.
+        </p>
+
+        <p>
+            Your Shopping Journey Starts Here!
+        </p>
+
+    </div>
+
+    <!-- Product Heading -->
+    <h2 class="heading">
+        Explore Our Products
+    </h2>
+
+    <!-- Product Section -->
+    <div class="products">
+
+        <!-- Product 1 -->
+        <div class="product">
+
+            <img
+            src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=400"
+            alt="Headphones">
+
+            <h3>Wireless Headphones</h3>
+
+            <p class="price">₹999</p>
+
+            <button>Add to Cart</button>
+
+        </div>
+
+        <!-- Product 2 -->
+        <div class="product">
+
+            <img
+            src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=400"
+            alt="Smart Watch">
+
+            <h3>Smart Watch</h3>
+
+            <p class="price">₹1,499</p>
+
+            <button>Add to Cart</button>
+
+        </div>
+
+        <!-- Product 3 -->
+        <div class="product">
+
+            <img
+            src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=400"
+            alt="Sports Shoes">
+
+            <h3>Sports Shoes</h3>
+
+            <p class="price">₹1,999</p>
+
+            <button>Add to Cart</button>
+
+        </div>
+
+        <!-- Product 4 -->
+        <div class="product">
+
+            <img
+            src="https://images.unsplash.com/photo-1526170375885-4d8ecf77b99f?w=400"
+            alt="Camera">
+
+            <h3>Digital Camera</h3>
+
+            <p class="price">₹4,999</p>
+
+            <button>Add to Cart</button>
+
+        </div>
+
+        <!-- Product 5 -->
+        <div class="product">
+
+            <img
+            src="https://images.unsplash.com/photo-1546868871-7041f2a55e12?w=400"
+            alt="Smart Watch">
+
+            <h3>Fitness Watch</h3>
+
+            <p class="price">₹2,499</p>
+
+            <button>Add to Cart</button>
+
+        </div>
+
+        <!-- Product 6 -->
+        <div class="product">
+
+            <img
+            src="https://images.unsplash.com/photo-1503602642458-232111445657?w=400"
+            alt="Chair">
+
+            <h3>Office Chair</h3>
+
+            <p class="price">₹2,999</p>
+
+            <button>Add to Cart</button>
+
+        </div>
+
+    </div>
+
+    <!-- Footer Section -->
+    <footer>
+
+        <h3>ShopFromHere</h3>
+
+        <p>
+            This is an educational project created
+            by a First Year B.Tech Student.
+        </p>
+
+        <p>
+            THIS IS NOT A COMMERCIAL WEBSITE
+        </p>
+
+        <p>
+            © 2027 ShopFromHere | All Rights Reserved
+        </p>
+
+    </footer>
+
+</body>
+</html>
+
